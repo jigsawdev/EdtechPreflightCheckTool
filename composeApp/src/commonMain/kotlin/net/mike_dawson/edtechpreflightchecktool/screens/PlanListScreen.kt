@@ -56,7 +56,7 @@ fun PlanListScreen(
                     modifier = Modifier.padding(24.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
-                    Text("Welcome to the EdTech pre-flight check tool! This is a quick cost estimator that can help you make decisions about how to optimise the cost-efficiency of an EdTech intervention you are planning, scaling, or already undertaking. This tool allows you to enter different categories of costs and other parameters to help you determine what impact your programme can have on learning outcomes.")
+                    Text("Welcome to EdTech Hub's cost calculator tool! This is a quick cost estimator that can help you make decisions about how to optimise the cost-efficiency of an EdTech intervention you are planning, scaling, or already undertaking. This tool allows you to enter different categories of costs and other parameters to help you determine what impact your programme can have on learning outcomes.")
 
                     Row(
                         verticalAlignment = Alignment.CenterVertically
