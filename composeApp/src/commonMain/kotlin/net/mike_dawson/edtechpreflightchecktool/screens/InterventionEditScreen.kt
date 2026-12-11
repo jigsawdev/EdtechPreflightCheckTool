@@ -134,7 +134,7 @@ fun InterventionEditScreen(
                 )
             },
             headlineContent = {
-                Text("Supports data sovereignty (on-prem/in-country hosting personal data)")
+                Text("Supports data sovereignty (on-premises/in-country hosting personal data)")
             },
             trailingContent = {
                 Checkbox(
