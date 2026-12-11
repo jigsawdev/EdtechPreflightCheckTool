@@ -1,12 +1,18 @@
 
-This is an EdTech "preflight check" cost calculator intended to make it quicker and easier to 
-estimate edtech intervention costs and likely return on investment.
+This is EdTech Hub's cost calculator tool, intended to make it quicker and easier to 
+estimate edtech intervention costs and likely cost-effectiveness.
 
 This is an early stage proof of concept software. It works and is provided in the hope that some 
 may find it useful.
 
 Developed by [Mike Dawson](https://www.linkedin.com/in/mikesdawson/), funded by and developed in 
 accordance with guidance from [EdTech Hub](https://www.edtechhub.org/).
+
+About EdTech Hub
+EdTech Hub is a global research partnership. Our goal is to empower people by giving them the evidence they need to make decisions about technology in education. Our evidence library is a repository of our latest research, findings, and wider literature on EdTech. As a global partnership, we seek to make our evidence available and accessible to those who are looking for EdTech solutions worldwide.
+EdTech Hub is supported by UK International Development, the World Bank, and UNICEF. The views in this document do not necessarily reflect the views of these organisations.
+To find out more about us, go to [edtechhub.org](https://edtechhub.org/). Our evidence library can be found at [docs.edtechhub.org/lib/](https://docs.edtechhub.org/lib/). 
+
 
 This is developed as a [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/) app using Kotlin. All data is stored locally (using
 browser storage on the web build and shared preferences on Android).
