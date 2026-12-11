@@ -1,6 +1,6 @@
 
 This is EdTech Hub's cost calculator tool, intended to make it quicker and easier to 
-estimate edtech intervention costs and likely cost-effectiveness.
+estimate edtech intervention costs and likely cost-effectiveness. We like to think of it as a 'pre-flight check' to ensure that before a new EdTech project takes off, consideration can be made for the cost implications.
 
 This is an early stage proof of concept software. It works and is provided in the hope that some 
 may find it useful.
