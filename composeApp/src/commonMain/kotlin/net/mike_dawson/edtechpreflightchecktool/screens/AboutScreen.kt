@@ -27,7 +27,7 @@ fun AboutScreen(
     ) {
         Text(
             buildAnnotatedString {
-                append("The EdTech pre-flight check tool builds on the work of EdTech Hub.\n\n")
+                append("The EdTech Hub's cost-calculator tool builds on the cost-effectiveness research of EdTech Hub.\n\n")
                 append("Copyright 2026 EdTech Hub. This is open source software licensed under the MIT License.\n\n")
                 append("This software includes open-source libraries, copyright their respective owners. See https://github.com/mikedawson/EdtechPreflightCheckTool for details.\n\n")
                 append("The tool was developed for organizations and analysts working in the Ed Tech space who need rapid cost-efficiency estimates that are reasonably accurate but not obsessively detailed.\n\n")
@@ -53,7 +53,7 @@ fun AboutScreen(
                 }
                 append("Standard cost categories are included (i.e., intervention direct costs, infrastructure, training and support), but you can also include other categories so it fits your intervention model. You can begin by editing the example provided or start your estimates from scratch.\n\n")
                 withStyle(style = ParagraphStyle(textAlign = TextAlign.Center)) {
-                    append("Because this tool is currently a proof of concept, your feedback is welcome! Please send comments or suggestions to joel@edtechhub.org")
+                    append("Because this tool is currently a proof of concept, your feedback is welcome! Please fill out a feedback form (https://forms.gle/QAFio3nSdAjifY3W6) or send comments and suggestions to joel@edtechhub.org")
                 }
             }
         )
